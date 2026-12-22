@@ -1,0 +1,13 @@
+.godot/
+builds/
+*.tmp
+*.log
+node_modules/
+.env
+.env.*
+export_credentials.cfg
+*.exe
+*.pck
+*.tpz
+*.zip
+*.pdf
