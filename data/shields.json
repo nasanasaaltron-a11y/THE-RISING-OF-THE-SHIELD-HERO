@@ -1,0 +1,9 @@
+[
+  {"id":"small","name":"Small Shield","material":"","reduction":0.80,"bonus_def":2,"bonus_hp":0,"color":"75cda7","description":"The first oath. Balanced frontal defense."},
+  {"id":"leaf","name":"Leaf Shield","material":"Medicinal Herb","reduction":0.80,"bonus_def":0,"bonus_hp":15,"color":"a1cd6c","description":"Unlocks field compounding. Mastery: +15 max HP."},
+  {"id":"pipe","name":"Pipe Shield","material":"Rusted Pipe","reduction":0.80,"bonus_def":6,"bonus_hp":0,"color":"98b9bb","description":"Unlocks Air Strike Shield. Mastery: +6 defense."},
+  {"id":"iron","name":"Iron Ore Shield","material":"Iron Ore","reduction":0.88,"bonus_def":12,"bonus_hp":0,"color":"b0c2cf","description":"Steel Wall: blocks 88% of damage. Mastery: +12 defense."},
+  {"id":"balloon","name":"Orange Balloon Shield","material":"Balloon Hide","reduction":0.80,"bonus_def":3,"bonus_hp":0,"color":"f1ab64","description":"Elastic guard knocks small enemies back. Mastery: +3 defense."},
+  {"id":"dog","name":"Black Dog Shield","material":"Black Dog Core","reduction":0.80,"bonus_def":24,"bonus_hp":0,"color":"b09dd5","description":"Perfect parries trigger a defense-scaled bite counter."},
+  {"id":"chimera","name":"Rift Chimera Shield","material":"Chimera Core","reduction":0.86,"bonus_def":28,"bonus_hp":0,"color":"bd9de0","description":"Wave trophy. Reinforced guard and +28 defense at mastery."}
+]
